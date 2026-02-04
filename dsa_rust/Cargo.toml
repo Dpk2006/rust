@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "arrays_vectors",
+    "linked_lists",
+    "stacks_queues",
+    "trees",
+    "graphs",
+    "sorting",
+    "searching",
+    "dynamic_programming",
+]
+
+resolver = "2"

@@ -1,0 +1,25 @@
+[workspace]
+members = [
+    "chapter_01_getting_started",
+    "chapter_02_guessing_game",
+    "chapter_03_common_concepts",
+    "chapter_04_ownership",
+    "chapter_05_structs",
+    "chapter_06_enums",
+    "chapter_07_packages",
+    "chapter_08_collections",
+    "chapter_09_error_handling",
+    "chapter_10_generics",
+    "chapter_11_testing",
+    "chapter_12_io_project",
+    "chapter_13_functional",
+    "chapter_14_cargo",
+    "chapter_15_smart_pointers",
+    "chapter_16_concurrency",
+    "chapter_17_oop",
+    "chapter_18_patterns",
+    "chapter_19_advanced",
+    "chapter_20_final_project",
+]
+
+resolver = "2"
